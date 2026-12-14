@@ -24,7 +24,7 @@ The ones that get used the most.
 
 📈 [**arcus-v2-farmer**](https://github.com/realnaka/arcus-v2-farmer) - Running live money on Arcus: a dollar-neutral basket that earns **open interest** instead of volume — plus the research, the risk rails and the points model that produced it
 
-🌀 [**alphaloop**](https://github.com/realnaka/alphaloop) (<!--stars:alphaloop-->20<!--/stars--> stars) - A human-agent investment research loop: you set the direction, the agent gathers the evidence, screens names and keeps the books — the human keeps the call
+🌀 [**alphaloop**](https://github.com/realnaka/alphaloop) (<!--stars:alphaloop-->21<!--/stars--> stars) - A human-agent investment research loop: you set the direction, the agent gathers the evidence, screens names and keeps the books — the human keeps the call
 
 📚 [**OpenOrder**](https://github.com/realnaka/OpenOrder) - Turns every agent conversation into a permanent, compounding investment-research wiki. Inspired by Karpathy's LLM Wiki
 

@@ -24,7 +24,7 @@
 
 📈 [**arcus-v2-farmer**](https://github.com/realnaka/arcus-v2-farmer) - 在 Arcus 上跑真钱的那个：赚**持仓时间**而不是成交量的美元中性篮子，含风控护栏、研究与估分模型
 
-🌀 [**alphaloop**](https://github.com/realnaka/alphaloop)（<!--stars:alphaloop-->20<!--/stars--> stars）- 人机投研闭环：人出方向，agent 负责找证据、筛标的、记账本，最后拍板的仍然是人
+🌀 [**alphaloop**](https://github.com/realnaka/alphaloop)（<!--stars:alphaloop-->21<!--/stars--> stars）- 人机投研闭环：人出方向，agent 负责找证据、筛标的、记账本，最后拍板的仍然是人
 
 📚 [**OpenOrder**](https://github.com/realnaka/OpenOrder) - 把每一次 agent 对话变成永久沉淀、跨 session 复利的投研 Wiki，灵感来自 Karpathy 的 LLM Wiki
 
